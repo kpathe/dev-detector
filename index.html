@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevDetective</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>DevDetective Dashboard</h1>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="username"
+          placeholder="Search GitHub username..."
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="recentSearch">Last searched:</div>
+      <div id="errorMsg" class="error">User not found!</div>
+
+      <div id="profile"></div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
